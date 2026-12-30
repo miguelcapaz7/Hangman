@@ -1,6 +1,6 @@
 # Hangman
 
-A browser-based Hangman game built with React 19 and Vite 8. The
+A browser-based Hangman game built with React and Vite. The
 application uses React Router for client-side routing and is deployed to
 GitHub Pages using GitHub Actions.
 
@@ -36,13 +36,13 @@ npm --version
 ### 1. Clone the repository
 
 ``` bash
-git clone https://github.com/miguelcapaz7/hangman.git
+git clone https://github.com/miguelcapaz7/Hangman.git
 ```
 
 Navigate into the project directory:
 
 ``` bash
-cd hangman
+cd Hangman
 ```
 
 ### 2. Install dependencies
@@ -67,12 +67,12 @@ application.
 
 ## Available Scripts
 
-  Command             Description
-  ------------------- --------------------------------------------------
-  `npm run dev`       Starts the local development server.
-  `npm run build`     Builds the application for production.
-  `npm run preview`   Serves the production build locally for testing.
-  `npm run lint`      Runs ESLint to check code quality.
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts the local development server |
+| `npm run build` | Builds the application for production |
+| `npm run preview` | Serves the production build locally for testing |
+| `npm run lint` | Runs ESLint to check code quality |
 
 ## Production Build
 
@@ -110,7 +110,7 @@ the GitHub Actions tab using `workflow_dispatch`.
 ## Project Structure
 
 ``` text
-hangman/
+Hangman/
 ├── public/             # Static assets
 ├── src/                # Application source code
 ├── .gitignore          # Ignored files
